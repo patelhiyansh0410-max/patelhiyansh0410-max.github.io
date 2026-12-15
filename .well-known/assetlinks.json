@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uk.wagenest.app",
+      "sha256_cert_fingerprints": [
+        "9A:02:7D:E6:6D:D2:9D:6C:06:80:24:90:08:A8:69:26:49:D6:82:BC:3E:05:BD:6E:36:E6:18:F5:4B:C1:D7:05"
+      ]
+    }
+  }
+]
